@@ -1,0 +1,25 @@
+baselines:
+  OntoGen:
+    repository: "https://github.com/schwallergroup/ontorag"
+    version: "4d54c8a"
+    native_output: "external/runs/ontogen/"
+    adapter_format: "generic"
+  AutoSchemaKG:
+    repository: "https://github.com/HKUST-KnowComp/AutoSchemaKG"
+    version: "d0a1666"
+    native_output: "external/runs/autoschemakg/"
+    adapter_format: "generic"
+  LLMs4OL_taxonomy:
+    repository: "https://github.com/hamedbabaei/llms4ol"
+    version: "cite-only"
+    adapter_format: "llms4ol"
+
+fairness:
+  domains: ["D1", "D2", "D3"]
+  same_seed_ontology: true
+  same_backbone_when_configurable: true
+  same_decoding_budget: true
+  candidate_budget:
+    concepts: 120
+    relations: 60
+    axioms: 20

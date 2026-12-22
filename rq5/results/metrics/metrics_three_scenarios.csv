@@ -1,0 +1,4 @@
+Scenario,Queries,Delivered,Coverage
+S2,120,120,1.0000
+S1,120,120,1.0000
+S3,120,67,0.5583

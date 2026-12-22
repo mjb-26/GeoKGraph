@@ -1,0 +1,25 @@
+{"query_id": "D2-Q0002", "domain": "D2", "concept_id": "D2-C00030", "concept_label": "罗德洛统（Ludlow）", "query_text": "Ludlow", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0003", "domain": "D2", "concept_id": "D2-C00032", "concept_label": "芙蓉世（Furongian）", "query_text": "Furongian", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0005", "domain": "D2", "concept_id": "D2-C00068", "concept_label": "角砾岩", "query_text": "角砾岩", "depth": 5, "lang": "zh"}
+{"query_id": "D2-Q0007", "domain": "D2", "concept_id": "D2-C00081", "concept_label": "区域变质矿床", "query_text": "区域变质矿床", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0011", "domain": "D2", "concept_id": "D2-C00099", "concept_label": "上泥盆统（Upper Devonian）", "query_text": "Upper Devonian", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0015", "domain": "D2", "concept_id": "D2-C00120", "concept_label": "早泥盆世（Early Devonian）", "query_text": "Early Devonian", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0016", "domain": "D2", "concept_id": "D2-C00124", "concept_label": "普林尼式（Plinian）​", "query_text": "Plinian", "depth": 2, "lang": "en"}
+{"query_id": "D2-Q0018", "domain": "D2", "concept_id": "D2-C00135", "concept_label": "中侏罗世（Middle Jurassic）", "query_text": "Middle Jurassic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0029", "domain": "D2", "concept_id": "D2-C00261", "concept_label": "接触变质岩", "query_text": "接触变质岩", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0032", "domain": "D2", "concept_id": "D2-C00267", "concept_label": "新生界（Cenozoic Erathem）", "query_text": "Cenozoic Erathem", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0036", "domain": "D2", "concept_id": "D2-C00275", "concept_label": "地球化学异常类型", "query_text": "地球化学异常类型", "depth": 1, "lang": "zh"}
+{"query_id": "D2-Q0041", "domain": "D2", "concept_id": "D2-C00344", "concept_label": "极性时（Chron）", "query_text": "Chron", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0043", "domain": "D2", "concept_id": "D2-C00363", "concept_label": "中生代（Mesozoic）", "query_text": "Mesozoic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0051", "domain": "D2", "concept_id": "D2-C00425", "concept_label": "属性枚举", "query_text": "属性枚举", "depth": 0, "lang": "zh"}
+{"query_id": "D2-Q0066", "domain": "D2", "concept_id": "D2-C00578", "concept_label": "晚白垩世（Late Cretaceous）", "query_text": "Late Cretaceous", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0071", "domain": "D2", "concept_id": "D2-C00634", "concept_label": "化学沉积矿床", "query_text": "化学沉积矿床", "depth": 4, "lang": "zh"}
+{"query_id": "D2-Q0073", "domain": "D2", "concept_id": "D2-C00660", "concept_label": "安山岩", "query_text": "安山岩", "depth": 6, "lang": "zh"}
+{"query_id": "D2-Q0075", "domain": "D2", "concept_id": "D2-C00674", "concept_label": "红柱石", "query_text": "红柱石", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0078", "domain": "D2", "concept_id": "D2-C00717", "concept_label": "长石", "query_text": "长石", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0081", "domain": "D2", "concept_id": "D2-C00737", "concept_label": "土伦阶（Turonian Stage）", "query_text": "Turonian Stage", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0084", "domain": "D2", "concept_id": "D2-C00746", "concept_label": "上奥陶统（Upper Ordovician）", "query_text": "上奥陶统", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0086", "domain": "D2", "concept_id": "D2-C00750", "concept_label": "托阿尔期（Toarcian）", "query_text": "Toarcian", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0093", "domain": "D2", "concept_id": "D2-C00804", "concept_label": "海泛面", "query_text": "海泛面", "depth": 7, "lang": "zh"}
+{"query_id": "D2-Q0099", "domain": "D2", "concept_id": "D2-C00851", "concept_label": "中侏罗统（Middle Jurassic）", "query_text": "Middle Jurassic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0100", "domain": "D2", "concept_id": "D2-C00865", "concept_label": "构造域", "query_text": "构造域", "depth": 2, "lang": "zh"}

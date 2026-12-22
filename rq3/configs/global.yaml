@@ -1,0 +1,135 @@
+project:
+  name: "GeoKGraph RQ3 — Ontology-Guided Instance Graph Construction"
+  version: "1.1.0"
+  seed: 42
+
+paths:
+  root: ""
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  data_gold: "data/gold"
+  scripts: "scripts"
+  results: "results"
+  manifest: "results/manifest"
+  rq3: "results/runs"
+  tables: "results/runs/tables"
+  notebooks: "notebooks"
+  rq1_root: "../rq1"
+  rq1_processed: "../rq1/data/processed"
+  rq1_results: "../rq1/results/runs"
+
+domains:
+  D1:
+    name: "Petroleum, oil, and gas"
+    rq1_processed: "../rq1/data/processed/d1_processed"
+    neo4j_label: "烃源岩0722"
+  D2:
+    name: "Global Cu-Au Deposits"
+    rq1_processed: "../rq1/data/processed/d2_processed"
+    neo4j_label: "本体知识图谱-全球铜金矿床260403"
+  D3:
+    name: "Fault and Basin Tectonics"
+    rq1_processed: "../rq1/data/processed/d3_processed"
+    neo4j_label: "本体知识图谱-构造地质学260401"
+
+retrieval:
+  embedding_dim: 1024
+  embedding_model: "BAAI/bge-m3"
+  primary_k: 10
+  secondary_ks: [5, 20, 50]
+  pool_depth: 50
+
+evaluation:
+  bootstrap_iterations: 1000
+  confidence_level: 0.95
+  agreement_target_kappa: 0.7
+  agreement_target_alpha: 0.7
+  holm_correction: true
+  llm_gold_chunks: 400
+  expert_gold_chunks: 200
+
+instance_methods:
+  EDC:
+    display_name: "EDC"
+    group: "external"
+    in_main_table: true
+    runnable: true
+    prediction_file: "extract_edc.jsonl"
+    supports_ontology_types: false
+  Unconstrained:
+    display_name: "Unconstrained extraction"
+    group: "ablation"
+    in_main_table: true
+    runnable: true
+    prediction_file: "extract_unconstrained.jsonl"
+    supports_ontology_types: true
+    mode: unconstrained
+  Full_ontology_single_prompt:
+    display_name: "Full ontology, single prompt"
+    group: "ablation"
+    in_main_table: true
+    runnable: true
+    prediction_file: "extract_full_ontology.jsonl"
+    supports_ontology_types: true
+    mode: full_ontology
+  Ontology_sharding_only:
+    display_name: "Ontology sharding only"
+    group: "ablation"
+    in_main_table: true
+    runnable: true
+    prediction_file: "extract_sharded.jsonl"
+    supports_ontology_types: true
+    mode: sharded
+  Sharding_plus_generation_constraints:
+    display_name: "Sharding + generation constraints"
+    group: "ablation"
+    in_main_table: true
+    runnable: true
+    prediction_file: "extract_gen_constraints.jsonl"
+    supports_ontology_types: true
+    mode: gen_constraints
+  Sharding_plus_posthoc_validation:
+    display_name: "Sharding + post-hoc validation only"
+    group: "ablation"
+    in_main_table: true
+    runnable: true
+    prediction_file: "extract_posthoc.jsonl"
+    supports_ontology_types: true
+    mode: posthoc
+  GeoKGraph_full:
+    display_name: "GeoKGraph full method"
+    group: "proposed"
+    in_main_table: true
+    runnable: true
+    prediction_file: "extract_geokgraph_full.jsonl"
+    supports_ontology_types: true
+    mode: geokgraph_full
+  KGGen:
+    display_name: "KGGen (cite only)"
+    group: "external"
+    in_main_table: false
+    runnable: false
+    prediction_file: "extract_kggen.jsonl"
+    supports_ontology_types: false
+    cite_reason: "Public (stair-lab/kg-gen) but schema-free; redundant with unconstrained."
+  GoLLIE:
+    display_name: "GoLLIE (cite only)"
+    group: "external"
+    in_main_table: false
+    runnable: false
+    prediction_file: "extract_gollie.jsonl"
+    supports_ontology_types: true
+    cite_reason: "Public weights (HiTZ/GoLLIE-7B); this host is CPU-only (CUDA + flash-attn required)."
+  Wikontic:
+    display_name: "Wikontic (cite only)"
+    group: "external"
+    in_main_table: false
+    runnable: false
+    prediction_file: "extract_wikontic.jsonl"
+    supports_ontology_types: false
+    cite_reason: "Public (screemix/Wikontic) but Wikidata-locked; not the geoscience schema."
+
+llm:
+  backbone: "deepseek/deepseek-v3.2 (via OpenRouter)"
+  temperature: 0.0
+  max_output_tokens: 3000

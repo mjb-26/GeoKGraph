@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Corpus derivatives and local model files
+*.parquet
+*.pdf
+!rq*/results/figures/*.pdf
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# Generated links for the active RQ1 domain
+/rq1/data/gold/queries.jsonl
+/rq1/data/gold/retrieval_pool.jsonl
+/rq1/data/gold/retrieval.jsonl
+/rq1/data/gold/abc.jsonl
+/rq1/data/gold/abc_sample.jsonl
+
+/rq*/results/runs/

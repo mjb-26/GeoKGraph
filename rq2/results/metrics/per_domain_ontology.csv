@@ -1,0 +1,16 @@
+method,metric,domain,value
+OntoGen,Acceptance,D1,0.050
+OntoGen,Acceptance,D2,0.150
+OntoGen,Acceptance,D3,0.100
+AutoSchemaKG,Acceptance,D1,0.300
+AutoSchemaKG,Acceptance,D2,0.300
+AutoSchemaKG,Acceptance,D3,0.100
+LLM_only,Acceptance,D1,0.300
+LLM_only,Acceptance,D2,0.200
+LLM_only,Acceptance,D3,0.400
+Corpus_grounded_no_constraints,Acceptance,D1,0.700
+Corpus_grounded_no_constraints,Acceptance,D2,0.500
+Corpus_grounded_no_constraints,Acceptance,D3,0.700
+GeoKGraph_full,Acceptance,D1,0.750
+GeoKGraph_full,Acceptance,D2,0.650
+GeoKGraph_full,Acceptance,D3,0.650

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying GeoKGraph manuscript when referring to the research results."
+type: software
+title: "GeoKGraph research software"
+authors:
+  - name: "GeoKGraph contributors"
+repository-code: "https://github.com/mjb-26/GeoKGraphRepo"
+preferred-citation:
+  type: unpublished
+  title: "GeoKGraph: Quality-Gated Knowledge Graph Construction for Geoscientific Question Answering"
+  authors:
+    - family-names: Bah
+      given-names: Mohamed Jaward
+    - family-names: Yu
+      given-names: Ting
+    - family-names: Jiang
+      given-names: Ting
+    - family-names: Xu
+      given-names: Zhihan
+    - family-names: Bu
+      given-names: Haili
+    - family-names: Cui
+      given-names: Shiyu
+    - family-names: Feng
+      given-names: Zhiqiang
+  notes: "Research manuscript"

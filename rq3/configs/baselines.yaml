@@ -1,0 +1,33 @@
+baselines:
+  EDC:
+    repository: "https://github.com/clear-nus/edc"
+    local_clone: "external/edc"
+    version: "OIE-stage only (canonicalization skipped: e5-mistral / HF blocked)"
+    in_main_table: true
+    runnable: true
+  KGGen:
+    repository: "https://github.com/stair-lab/kg-gen"
+    pypi: "kg-gen"
+    version: "cited, not run"
+    in_main_table: false
+    runnable: false
+  GoLLIE:
+    repository: "https://github.com/hitz-zentroa/GoLLIE"
+    weights: "HiTZ/GoLLIE-7B"
+    version: "cited, not run"
+    in_main_table: false
+    runnable: false
+  Wikontic:
+    repository: "https://github.com/screemix/Wikontic"
+    version: "cited, not run"
+    in_main_table: false
+    runnable: false
+
+fairness:
+  domains: ["D1", "D2", "D3"]
+  same_corpus_split: true
+  same_ontology: true
+  same_llm_backbone_when_configurable: true
+  same_decoding_budget: true
+  eval_unit: "chunk"
+  no_queries: true

@@ -1,0 +1,136 @@
+project:
+  name: "GeoKGraph RQ4 — Hybrid GraphRAG Reasoning"
+  version: "1.1.0"
+  seed: 42
+
+paths:
+  root: ""
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  data_gold: "data/gold"
+  scripts: "scripts"
+  results: "results"
+  manifest: "results/manifest"
+  rq4: "results/runs"
+  tables: "results/runs/tables"
+  notebooks: "notebooks"
+  rq1_root: "../rq1"
+  rq1_processed: "../rq1/data/processed"
+  rq1_results: "../rq1/results/runs"
+  env_file: "global-cu-au-deposits/.env"
+
+domains:
+  D1:
+    name: "Petroleum, oil, and gas"
+    rq1_processed: "../rq1/data/processed/d1_processed"
+    neo4j_label: "烃源岩0722"
+  D2:
+    name: "Global Cu-Au Deposits"
+    rq1_processed: "../rq1/data/processed/d2_processed"
+    neo4j_label: "本体知识图谱-全球铜金矿床260403"
+  D3:
+    name: "Fault and Basin Tectonics"
+    rq1_processed: "../rq1/data/processed/d3_processed"
+    neo4j_label: "本体知识图谱-构造地质学260401"
+
+retrieval:
+  embedding_dim: 1024
+  embedding_model: "BAAI/bge-m3"
+  local_snapshot: "models/bge-m3"
+  primary_k: 20
+  secondary_ks: [5, 20, 50]
+  pool_depth: 50
+  rrf_k: 60
+  top_k_chunks: 20
+  top_k_triples: 20
+  top_k_concepts: 10
+
+abc:
+  lambda_hierarchical: 0.5
+  channel_a_threshold: 0.65
+  channel_b_threshold: 0.72
+  max_tags_per_chunk: 8
+
+evaluation:
+  bootstrap_iterations: 1000
+  confidence_level: 0.95
+  agreement_target_kappa: 0.7
+  agreement_target_alpha: 0.7
+  holm_correction: true
+  questions_per_domain: 40
+  gold_mix: { factual: 10, multi_hop: 10, comparative: 10, synthesis: 10 }
+
+qa_methods:
+  llm_only:
+    display_name: "LLM-only"
+    group: "external"
+    in_main_table: true
+    runnable: true
+    harness: "in_repo"
+    prediction_file: "qa_llm_only.jsonl"
+    retrieval_sources: []
+  rag:
+    display_name: "Document RAG"
+    group: "external"
+    in_main_table: true
+    runnable: true
+    harness: "in_repo"
+    prediction_file: "qa_document_rag.jsonl"
+    retrieval_sources: ["chunks"]
+  hipporag:
+    display_name: "HippoRAG 2"
+    group: "external"
+    in_main_table: true
+    runnable: false
+    harness: "external"
+    prediction_file: "qa_hipporag.jsonl"
+    retrieval_sources: ["kg", "passages"]
+  ms_graphrag:
+    display_name: "Microsoft GraphRAG"
+    group: "external"
+    in_main_table: true
+    runnable: false
+    harness: "external"
+    prediction_file: "qa_microsoft_graphrag.jsonl"
+    retrieval_sources: ["community_graph"]
+  triplerag:
+    display_name: "TripleRAG"
+    group: "ablation"
+    in_main_table: true
+    runnable: true
+    harness: "in_repo"
+    prediction_file: "qa_triplerag.jsonl"
+    retrieval_sources: ["triples"]
+  geokgraph:
+    display_name: "GeoKGraph"
+    group: "proposed"
+    in_main_table: true
+    runnable: true
+    harness: "in_repo"
+    prediction_file: "qa_geokgraph.jsonl"
+    retrieval_sources: ["chunks", "ontology", "instance_graph", "triples"]
+
+cite_only:
+  LightRAG:
+    display_name: "LightRAG (cite only)"
+    group: "external"
+    in_main_table: false
+    runnable: false
+    cite_reason: "The preliminary index covered only 50 documents and is excluded from the six-system comparison."
+  PathRAG:
+    display_name: "PathRAG (cite only)"
+    group: "external"
+    in_main_table: false
+    runnable: false
+    cite_reason: "LightRAG fork excluded from the six-system comparison."
+  KAG:
+    display_name: "KAG (cite only)"
+    group: "external"
+    in_main_table: false
+    runnable: false
+    cite_reason: "OpenSPG/Java stack; no real file-based runner on this host."
+
+llm:
+  backbone: "deepseek/deepseek-v3.2"
+  temperature: 0.0
+  max_output_tokens: 600

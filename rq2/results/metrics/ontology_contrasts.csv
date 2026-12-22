@@ -1,0 +1,5 @@
+metric,treatment,control,diff
+Acceptance,GeoKGraph_full,OntoGen,0.583
+Acceptance,GeoKGraph_full,AutoSchemaKG,0.450
+Acceptance,GeoKGraph_full,LLM_only,0.383
+Acceptance,GeoKGraph_full,Corpus_grounded_no_constraints,0.050

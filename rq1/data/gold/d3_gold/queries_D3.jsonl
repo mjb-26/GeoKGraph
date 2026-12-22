@@ -1,0 +1,100 @@
+{"query_id": "D3-Q0001", "domain": "D3", "concept_id": "D3-C00102", "concept_label": "Negative Flower Structure", "query_text": "Negative Flower Structure", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0002", "domain": "D3", "concept_id": "D3-C00095", "concept_label": "Listric Fault", "query_text": "Listric Fault", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0003", "domain": "D3", "concept_id": "D3-C00111", "concept_label": "Shear Sense Indicators", "query_text": "Shear Sense Indicators", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0004", "domain": "D3", "concept_id": "D3-C00006", "concept_label": "Fault Core", "query_text": "Fault Core", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0005", "domain": "D3", "concept_id": "D3-C00141", "concept_label": "Extensional Regime", "query_text": "Extensional Regime", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0006", "domain": "D3", "concept_id": "D3-C00020", "concept_label": "S-C Fabrics", "query_text": "S-C Fabrics", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0007", "domain": "D3", "concept_id": "D3-C00124", "concept_label": "Ductile Shear Zone", "query_text": "Ductile Shear Zone", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0008", "domain": "D3", "concept_id": "D3-C00068", "concept_label": "Structural Elements", "query_text": "Structural Elements", "depth": 1, "lang": "en"}
+{"query_id": "D3-Q0009", "domain": "D3", "concept_id": "D3-C00133", "concept_label": "Detachment Fold", "query_text": "Detachment Fold", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0010", "domain": "D3", "concept_id": "D3-C00143", "concept_label": "Basin", "query_text": "Basin", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0011", "domain": "D3", "concept_id": "D3-C00041", "concept_label": "Field Measurement", "query_text": "Field Measurement", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0012", "domain": "D3", "concept_id": "D3-C00005", "concept_label": "Tectonic Regimes", "query_text": "Tectonic Regimes", "depth": 1, "lang": "en"}
+{"query_id": "D3-Q0013", "domain": "D3", "concept_id": "D3-C00122", "concept_label": "Accretionary Prism", "query_text": "Accretionary Prism", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0014", "domain": "D3", "concept_id": "D3-C00045", "concept_label": "Releasing Bend", "query_text": "Releasing Bend", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0015", "domain": "D3", "concept_id": "D3-C00085", "concept_label": "Stereographic Projection", "query_text": "Stereographic Projection", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0016", "domain": "D3", "concept_id": "D3-C00112", "concept_label": "Sigma-type Porphyroclast", "query_text": "Sigma-type Porphyroclast", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0017", "domain": "D3", "concept_id": "D3-C00137", "concept_label": "Tectonic Phase", "query_text": "Tectonic Phase", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0018", "domain": "D3", "concept_id": "D3-C00049", "concept_label": "Main Frontal Thrust", "query_text": "Main Frontal Thrust", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0019", "domain": "D3", "concept_id": "D3-C00009", "concept_label": "Temporal Aspects", "query_text": "Temporal Aspects", "depth": 1, "lang": "en"}
+{"query_id": "D3-Q0020", "domain": "D3", "concept_id": "D3-C00105", "concept_label": "Fractures and Joints", "query_text": "Fractures and Joints", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0021", "domain": "D3", "concept_id": "D3-C00064", "concept_label": "Compressional Regime", "query_text": "Compressional Regime", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0022", "domain": "D3", "concept_id": "D3-C00072", "concept_label": "Gneissic Foliation", "query_text": "Gneissic Foliation", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0023", "domain": "D3", "concept_id": "D3-C00039", "concept_label": "Sinistral Fault", "query_text": "Sinistral Fault", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0024", "domain": "D3", "concept_id": "D3-C00021", "concept_label": "Stretching Lineation", "query_text": "Stretching Lineation", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0025", "domain": "D3", "concept_id": "D3-C00044", "concept_label": "Basal Accretion", "query_text": "Basal Accretion", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0026", "domain": "D3", "concept_id": "D3-C00096", "concept_label": "Salt Sheet", "query_text": "Salt Sheet", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0027", "domain": "D3", "concept_id": "D3-C00030", "concept_label": "Ductile Deformation", "query_text": "Ductile Deformation", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0028", "domain": "D3", "concept_id": "D3-C00086", "concept_label": "Microstructures", "query_text": "Microstructures", "depth": 1, "lang": "en"}
+{"query_id": "D3-Q0029", "domain": "D3", "concept_id": "D3-C00075", "concept_label": "Chevron Fold", "query_text": "Chevron Fold", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0030", "domain": "D3", "concept_id": "D3-C00037", "concept_label": "Layer-parallel Shortening", "query_text": "Layer-parallel Shortening", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0031", "domain": "D3", "concept_id": "D3-C00087", "concept_label": "Fundamentals", "query_text": "Fundamentals", "depth": 1, "lang": "en"}
+{"query_id": "D3-Q0032", "domain": "D3", "concept_id": "D3-C00007", "concept_label": "Geologic Map", "query_text": "Geologic Map", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0033", "domain": "D3", "concept_id": "D3-C00147", "concept_label": "Salt Diapir", "query_text": "Salt Diapir", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0034", "domain": "D3", "concept_id": "D3-C00136", "concept_label": "Fracture Zone", "query_text": "Fracture Zone", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0035", "domain": "D3", "concept_id": "D3-C00131", "concept_label": "Thrust Fault", "query_text": "Thrust Fault", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0036", "domain": "D3", "concept_id": "D3-C00055", "concept_label": "Mineral Lineation", "query_text": "Mineral Lineation", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0037", "domain": "D3", "concept_id": "D3-C00013", "concept_label": "Box Fold", "query_text": "Box Fold", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0038", "domain": "D3", "concept_id": "D3-C00051", "concept_label": "Mylonite", "query_text": "Mylonite", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0039", "domain": "D3", "concept_id": "D3-C00034", "concept_label": "Fault Duplex", "query_text": "Fault Duplex", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0040", "domain": "D3", "concept_id": "D3-C00119", "concept_label": "Crenulation Lineation", "query_text": "Crenulation Lineation", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0041", "domain": "D3", "concept_id": "D3-C00080", "concept_label": "Dome", "query_text": "Dome", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0042", "domain": "D3", "concept_id": "D3-C00107", "concept_label": "Microbreccia", "query_text": "Microbreccia", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0043", "domain": "D3", "concept_id": "D3-C00135", "concept_label": "Dislocation Creep", "query_text": "Dislocation Creep", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0044", "domain": "D3", "concept_id": "D3-C00149", "concept_label": "Fault-propagation Fold", "query_text": "Fault-propagation Fold", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0045", "domain": "D3", "concept_id": "D3-C00138", "concept_label": "Mylonitic Shear Zone", "query_text": "Mylonitic Shear Zone", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0046", "domain": "D3", "concept_id": "D3-C00091", "concept_label": "Cataclasite", "query_text": "Cataclasite", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0047", "domain": "D3", "concept_id": "D3-C00099", "concept_label": "Principal Stress", "query_text": "Principal Stress", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0048", "domain": "D3", "concept_id": "D3-C00060", "concept_label": "Slickenside", "query_text": "Slickenside", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0049", "domain": "D3", "concept_id": "D3-C00108", "concept_label": "Slip Vector", "query_text": "Slip Vector", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0050", "domain": "D3", "concept_id": "D3-C00002", "concept_label": "Stylolitic Joint", "query_text": "Stylolitic Joint", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0051", "domain": "D3", "concept_id": "D3-C00014", "concept_label": "Strike-slip Fault", "query_text": "Strike-slip Fault", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0052", "domain": "D3", "concept_id": "D3-C00128", "concept_label": "Orogen", "query_text": "Orogen", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0053", "domain": "D3", "concept_id": "D3-C00059", "concept_label": "Mountain Belt", "query_text": "Mountain Belt", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0054", "domain": "D3", "concept_id": "D3-C00043", "concept_label": "Microfracture", "query_text": "Microfracture", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0055", "domain": "D3", "concept_id": "D3-C00026", "concept_label": "Structural Geology", "query_text": "Structural Geology", "depth": 0, "lang": "en"}
+{"query_id": "D3-Q0056", "domain": "D3", "concept_id": "D3-C00012", "concept_label": "Frontal Accretion", "query_text": "Frontal Accretion", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0057", "domain": "D3", "concept_id": "D3-C00073", "concept_label": "Anticline", "query_text": "Anticline", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0058", "domain": "D3", "concept_id": "D3-C00071", "concept_label": "Foliation", "query_text": "Foliation", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0059", "domain": "D3", "concept_id": "D3-C00015", "concept_label": "Joint", "query_text": "Joint", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0060", "domain": "D3", "concept_id": "D3-C00046", "concept_label": "Lineation", "query_text": "Lineation", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0061", "domain": "D3", "concept_id": "D3-C00148", "concept_label": "Delta-type Porphyroclast", "query_text": "Delta-type Porphyroclast", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0062", "domain": "D3", "concept_id": "D3-C00134", "concept_label": "Fault-related Fold", "query_text": "Fault-related Fold", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0063", "domain": "D3", "concept_id": "D3-C00130", "concept_label": "Deformation Mechanisms", "query_text": "Deformation Mechanisms", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0064", "domain": "D3", "concept_id": "D3-C00115", "concept_label": "Tensile Fracture", "query_text": "Tensile Fracture", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0065", "domain": "D3", "concept_id": "D3-C00093", "concept_label": "Imbricate Fan", "query_text": "Imbricate Fan", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0066", "domain": "D3", "concept_id": "D3-C00032", "concept_label": "Pi-diagram", "query_text": "Pi-diagram", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0067", "domain": "D3", "concept_id": "D3-C00074", "concept_label": "Fold Kinematics", "query_text": "Fold Kinematics", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0068", "domain": "D3", "concept_id": "D3-C00061", "concept_label": "Fold-and-thrust Belt", "query_text": "Fold-and-thrust Belt", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0069", "domain": "D3", "concept_id": "D3-C00121", "concept_label": "Mapping and Measurement", "query_text": "Mapping and Measurement", "depth": 1, "lang": "en"}
+{"query_id": "D3-Q0070", "domain": "D3", "concept_id": "D3-C00011", "concept_label": "Stress", "query_text": "Stress", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0071", "domain": "D3", "concept_id": "D3-C00123", "concept_label": "Antithetic Fault", "query_text": "Antithetic Fault", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0072", "domain": "D3", "concept_id": "D3-C00023", "concept_label": "Overprinting Relationship", "query_text": "Overprinting Relationship", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0073", "domain": "D3", "concept_id": "D3-C00077", "concept_label": "Diffusion Creep", "query_text": "Diffusion Creep", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0074", "domain": "D3", "concept_id": "D3-C00076", "concept_label": "Cross Section", "query_text": "Cross Section", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0075", "domain": "D3", "concept_id": "D3-C00079", "concept_label": "Salt Weld", "query_text": "Salt Weld", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0076", "domain": "D3", "concept_id": "D3-C00035", "concept_label": "Synthetic Fault", "query_text": "Synthetic Fault", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0077", "domain": "D3", "concept_id": "D3-C00040", "concept_label": "Slaty Cleavage", "query_text": "Slaty Cleavage", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0078", "domain": "D3", "concept_id": "D3-C00050", "concept_label": "Brittle Shear Zone", "query_text": "Brittle Shear Zone", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0079", "domain": "D3", "concept_id": "D3-C00018", "concept_label": "Pull-apart Basin", "query_text": "Pull-apart Basin", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0080", "domain": "D3", "concept_id": "D3-C00104", "concept_label": "Pressure Solution", "query_text": "Pressure Solution", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0081", "domain": "D3", "concept_id": "D3-C00098", "concept_label": "Monocline", "query_text": "Monocline", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0082", "domain": "D3", "concept_id": "D3-C00031", "concept_label": "Net Slip", "query_text": "Net Slip", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0083", "domain": "D3", "concept_id": "D3-C00126", "concept_label": "Salt Tectonic System", "query_text": "Salt Tectonic System", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0084", "domain": "D3", "concept_id": "D3-C00081", "concept_label": "Transpressional Regime", "query_text": "Transpressional Regime", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0085", "domain": "D3", "concept_id": "D3-C00106", "concept_label": "Fault Kinematics", "query_text": "Fault Kinematics", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0086", "domain": "D3", "concept_id": "D3-C00001", "concept_label": "Fault Gouge", "query_text": "Fault Gouge", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0087", "domain": "D3", "concept_id": "D3-C00083", "concept_label": "Elastic Deformation", "query_text": "Elastic Deformation", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0088", "domain": "D3", "concept_id": "D3-C00114", "concept_label": "Granitoid Dome", "query_text": "Granitoid Dome", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0089", "domain": "D3", "concept_id": "D3-C00097", "concept_label": "Axial Planar Cleavage", "query_text": "Axial Planar Cleavage", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0090", "domain": "D3", "concept_id": "D3-C00010", "concept_label": "Salt Wall", "query_text": "Salt Wall", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0091", "domain": "D3", "concept_id": "D3-C00025", "concept_label": "Dextral Fault", "query_text": "Dextral Fault", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0092", "domain": "D3", "concept_id": "D3-C00140", "concept_label": "Cataclasis", "query_text": "Cataclasis", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0093", "domain": "D3", "concept_id": "D3-C00065", "concept_label": "Symmetrical Anticline", "query_text": "Symmetrical Anticline", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0094", "domain": "D3", "concept_id": "D3-C00066", "concept_label": "Transform Fault", "query_text": "Transform Fault", "depth": 4, "lang": "en"}
+{"query_id": "D3-Q0095", "domain": "D3", "concept_id": "D3-C00132", "concept_label": "Schistosity", "query_text": "Schistosity", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0096", "domain": "D3", "concept_id": "D3-C00118", "concept_label": "Pressure Shadow", "query_text": "Pressure Shadow", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0097", "domain": "D3", "concept_id": "D3-C00028", "concept_label": "Strain", "query_text": "Strain", "depth": 2, "lang": "en"}
+{"query_id": "D3-Q0098", "domain": "D3", "concept_id": "D3-C00092", "concept_label": "Detachment Fault", "query_text": "Detachment Fault", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0099", "domain": "D3", "concept_id": "D3-C00058", "concept_label": "Fault Linkage", "query_text": "Fault Linkage", "depth": 3, "lang": "en"}
+{"query_id": "D3-Q0100", "domain": "D3", "concept_id": "D3-C00019", "concept_label": "Finite Strain", "query_text": "Finite Strain", "depth": 3, "lang": "en"}

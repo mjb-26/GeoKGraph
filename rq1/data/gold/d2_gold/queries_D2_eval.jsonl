@@ -1,0 +1,50 @@
+{"query_id": "D2-Q0005", "domain": "D2", "concept_id": "D2-C00068", "concept_label": "角砾岩", "query_text": "角砾岩", "depth": 5, "lang": "zh"}
+{"query_id": "D2-Q0008", "domain": "D2", "concept_id": "D2-C00083", "concept_label": "古近纪（Paleogene）", "query_text": "Paleogene", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0009", "domain": "D2", "concept_id": "D2-C00086", "concept_label": "奥陶系（Ordovician system）", "query_text": "Ordovician system", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0010", "domain": "D2", "concept_id": "D2-C00086", "concept_label": "奥陶系（Ordovician system）", "query_text": "奥陶系", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0011", "domain": "D2", "concept_id": "D2-C00099", "concept_label": "上泥盆统（Upper Devonian）", "query_text": "Upper Devonian", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0013", "domain": "D2", "concept_id": "D2-C00112", "concept_label": "透射", "query_text": "透射", "depth": 2, "lang": "zh"}
+{"query_id": "D2-Q0015", "domain": "D2", "concept_id": "D2-C00120", "concept_label": "早泥盆世（Early Devonian）", "query_text": "Early Devonian", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0017", "domain": "D2", "concept_id": "D2-C00133", "concept_label": "下三叠统（Lower Triassic）", "query_text": "Lower Triassic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0018", "domain": "D2", "concept_id": "D2-C00135", "concept_label": "中侏罗世（Middle Jurassic）", "query_text": "Middle Jurassic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0020", "domain": "D2", "concept_id": "D2-C00164", "concept_label": "中泥盆统（Middle Devonian）", "query_text": "Middle Devonian", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0022", "domain": "D2", "concept_id": "D2-C00184", "concept_label": "混合岩", "query_text": "混合岩", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0023", "domain": "D2", "concept_id": "D2-C00199", "concept_label": "全新统（Holocene series）", "query_text": "Holocene series", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0024", "domain": "D2", "concept_id": "D2-C00202", "concept_label": "古生界（ Paleozoic Erathem）", "query_text": "Paleozoic Erathem", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0027", "domain": "D2", "concept_id": "D2-C00238", "concept_label": "早三叠世 (Early Triassic)", "query_text": "早三叠世", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0028", "domain": "D2", "concept_id": "D2-C00256", "concept_label": "元古宙（Proterozoic）", "query_text": "Proterozoic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0032", "domain": "D2", "concept_id": "D2-C00267", "concept_label": "新生界（Cenozoic Erathem）", "query_text": "Cenozoic Erathem", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0034", "domain": "D2", "concept_id": "D2-C00272", "concept_label": "统（Series）", "query_text": "Series", "depth": 2, "lang": "en"}
+{"query_id": "D2-Q0035", "domain": "D2", "concept_id": "D2-C00273", "concept_label": "沸石", "query_text": "沸石", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0037", "domain": "D2", "concept_id": "D2-C00315", "concept_label": "火山成因", "query_text": "火山成因", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0038", "domain": "D2", "concept_id": "D2-C00327", "concept_label": "黄铜矿", "query_text": "黄铜矿", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0041", "domain": "D2", "concept_id": "D2-C00344", "concept_label": "极性时（Chron）", "query_text": "Chron", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0043", "domain": "D2", "concept_id": "D2-C00363", "concept_label": "中生代（Mesozoic）", "query_text": "Mesozoic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0044", "domain": "D2", "concept_id": "D2-C00369", "concept_label": "第二统（Series 2）", "query_text": "Series 2", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0045", "domain": "D2", "concept_id": "D2-C00397", "concept_label": "第四系（Quaternary system）", "query_text": "Quaternary system", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0048", "domain": "D2", "concept_id": "D2-C00411", "concept_label": "角岩", "query_text": "角岩", "depth": 4, "lang": "zh"}
+{"query_id": "D2-Q0050", "domain": "D2", "concept_id": "D2-C00420", "concept_label": "石膏", "query_text": "石膏", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0052", "domain": "D2", "concept_id": "D2-C00431", "concept_label": "闪锌矿", "query_text": "闪锌矿", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0055", "domain": "D2", "concept_id": "D2-C00457", "concept_label": "剪切裂隙", "query_text": "剪切裂隙", "depth": 4, "lang": "zh"}
+{"query_id": "D2-Q0056", "domain": "D2", "concept_id": "D2-C00477", "concept_label": "白垩纪（Cretaceous）", "query_text": "Cretaceous", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0064", "domain": "D2", "concept_id": "D2-C00563", "concept_label": "宇（Eonothem）", "query_text": "Eonothem", "depth": 2, "lang": "en"}
+{"query_id": "D2-Q0066", "domain": "D2", "concept_id": "D2-C00578", "concept_label": "晚白垩世（Late Cretaceous）", "query_text": "Late Cretaceous", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0068", "domain": "D2", "concept_id": "D2-C00609", "concept_label": "侏罗纪（Jurassic）", "query_text": "Jurassic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0069", "domain": "D2", "concept_id": "D2-C00610", "concept_label": "下泥盆统（Lower Devonian）", "query_text": "Lower Devonian", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0070", "domain": "D2", "concept_id": "D2-C00627", "concept_label": "新生代（Cenozoic）", "query_text": "Cenozoic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0073", "domain": "D2", "concept_id": "D2-C00660", "concept_label": "安山岩", "query_text": "安山岩", "depth": 6, "lang": "zh"}
+{"query_id": "D2-Q0074", "domain": "D2", "concept_id": "D2-C00669", "concept_label": "下侏罗统（Lower Jurassic）", "query_text": "Lower Jurassic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0075", "domain": "D2", "concept_id": "D2-C00674", "concept_label": "红柱石", "query_text": "红柱石", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0078", "domain": "D2", "concept_id": "D2-C00717", "concept_label": "长石", "query_text": "长石", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0079", "domain": "D2", "concept_id": "D2-C00729", "concept_label": "新近系（Neogene system）", "query_text": "新近系", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0080", "domain": "D2", "concept_id": "D2-C00734", "concept_label": "太古宇（Archean Eonothem）", "query_text": "太古宇", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0083", "domain": "D2", "concept_id": "D2-C00746", "concept_label": "上奥陶统（Upper Ordovician）", "query_text": "Upper Ordovician", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0084", "domain": "D2", "concept_id": "D2-C00746", "concept_label": "上奥陶统（Upper Ordovician）", "query_text": "上奥陶统", "depth": 3, "lang": "zh"}
+{"query_id": "D2-Q0085", "domain": "D2", "concept_id": "D2-C00747", "concept_label": "成矿控制因素", "query_text": "成矿控制因素", "depth": 1, "lang": "zh"}
+{"query_id": "D2-Q0087", "domain": "D2", "concept_id": "D2-C00759", "concept_label": "奥陶纪（Ordovician）", "query_text": "Ordovician", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0089", "domain": "D2", "concept_id": "D2-C00775", "concept_label": "中三叠世（Middle Triassic）", "query_text": "Middle Triassic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0090", "domain": "D2", "concept_id": "D2-C00779", "concept_label": "向斜", "query_text": "向斜", "depth": 4, "lang": "zh"}
+{"query_id": "D2-Q0091", "domain": "D2", "concept_id": "D2-C00782", "concept_label": "中新世（Miocene）", "query_text": "Miocene", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0095", "domain": "D2", "concept_id": "D2-C00816", "concept_label": "早侏罗世（Early Jurassic）", "query_text": "Early Jurassic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0099", "domain": "D2", "concept_id": "D2-C00851", "concept_label": "中侏罗统（Middle Jurassic）", "query_text": "Middle Jurassic", "depth": 3, "lang": "en"}
+{"query_id": "D2-Q0100", "domain": "D2", "concept_id": "D2-C00865", "concept_label": "构造域", "query_text": "构造域", "depth": 2, "lang": "zh"}

@@ -1,0 +1,3499 @@
+{
+ "domain": "D1",
+ "source": "Neo4j 烃源岩0722 (read-only export from rq1/data/processed/d1_processed/ontology_D1.json)",
+ "concepts": [
+  {
+   "id": "D1-C00001",
+   "label": "镜质体反射率 (Ro)",
+   "label_zh": "镜质体反射率 (Ro)",
+   "label_en": "Ro",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00002",
+   "label": "Tmax",
+   "label_zh": "",
+   "label_en": "Tmax",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00003",
+   "label": "光学参数",
+   "label_zh": "光学参数",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00004",
+   "label": "未成熟阶段",
+   "label_zh": "未成熟阶段",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00005",
+   "label": "成熟阶段",
+   "label_zh": "成熟阶段",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00006",
+   "label": "高熟及过熟阶段",
+   "label_zh": "高熟及过熟阶段",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00007",
+   "label": "泥岩烃源岩",
+   "label_zh": "泥岩烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00008",
+   "label": "碳质页岩烃源岩",
+   "label_zh": "碳质页岩烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00009",
+   "label": "碳酸盐岩烃源岩",
+   "label_zh": "碳酸盐岩烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00010",
+   "label": "煤系烃源岩",
+   "label_zh": "煤系烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00011",
+   "label": "黑色页岩",
+   "label_zh": "黑色页岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00012",
+   "label": "硅质页岩",
+   "label_zh": "硅质页岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00013",
+   "label": "泥质页岩",
+   "label_zh": "泥质页岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00014",
+   "label": "海相烃源岩",
+   "label_zh": "海相烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00015",
+   "label": "湖相烃源岩",
+   "label_zh": "湖相烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00016",
+   "label": "煤质烃源岩",
+   "label_zh": "煤质烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00017",
+   "label": "H/C",
+   "label_zh": "",
+   "label_en": "H/C",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00018",
+   "label": "O/C",
+   "label_zh": "",
+   "label_en": "O/C",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00019",
+   "label": "氧指数（OI）",
+   "label_zh": "氧指数（OI）",
+   "label_en": "OI",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00020",
+   "label": "C",
+   "label_zh": "",
+   "label_en": "C",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00021",
+   "label": "H",
+   "label_zh": "",
+   "label_en": "H",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00022",
+   "label": "O",
+   "label_zh": "",
+   "label_en": "O",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00023",
+   "label": "S",
+   "label_zh": "",
+   "label_en": "S",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00024",
+   "label": "N",
+   "label_zh": "",
+   "label_en": "N",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00025",
+   "label": "显微组分",
+   "label_zh": "显微组分",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00026",
+   "label": "元素/化合物比值",
+   "label_zh": "元素/化合物比值",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00027",
+   "label": "元素/化合物",
+   "label_zh": "元素/化合物",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00028",
+   "label": "有机显微组分指数（TI）",
+   "label_zh": "有机显微组分指数（TI）",
+   "label_en": "TI",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00029",
+   "label": "丝质体/壳质组",
+   "label_zh": "丝质体/壳质组",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00030",
+   "label": "镜质体",
+   "label_zh": "镜质体",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00031",
+   "label": "惰质体",
+   "label_zh": "惰质体",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00032",
+   "label": "稀质组",
+   "label_zh": "稀质组",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00033",
+   "label": "官能团",
+   "label_zh": "官能团",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00034",
+   "label": "-CH",
+   "label_zh": "",
+   "label_en": "-CH",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00035",
+   "label": "-CC",
+   "label_zh": "",
+   "label_en": "-CC",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00036",
+   "label": "-CO",
+   "label_zh": "",
+   "label_en": "-CO",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00037",
+   "label": "-SO",
+   "label_zh": "",
+   "label_en": "-SO",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00038",
+   "label": "生物标志芳香烃",
+   "label_zh": "生物标志芳香烃",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00039",
+   "label": "甲基菲化合物",
+   "label_zh": "甲基菲化合物",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00040",
+   "label": "烷基DBT化合物",
+   "label_zh": "烷基DBT化合物",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00041",
+   "label": "三芳香族甾烷(TAS)",
+   "label_zh": "三芳香族甾烷(TAS)",
+   "label_en": "TAS",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00042",
+   "label": "甲基菲指数MPI1",
+   "label_zh": "甲基菲指数MPI1",
+   "label_en": "",
+   "aliases": [],
+   "depth": 2
+  },
+  {
+   "id": "D1-C00043",
+   "label": "甲基菲指数MPI2",
+   "label_zh": "甲基菲指数MPI2",
+   "label_en": "",
+   "aliases": [],
+   "depth": 2
+  },
+  {
+   "id": "D1-C00044",
+   "label": "4-MDBT/1-MDBT",
+   "label_zh": "",
+   "label_en": "4-MDBT/1-MDBT",
+   "aliases": [],
+   "depth": 2
+  },
+  {
+   "id": "D1-C00045",
+   "label": "4,6-/1,14-DMDBT",
+   "label_zh": "",
+   "label_en": "4,6-/1,14-DMDBT",
+   "aliases": [],
+   "depth": 2
+  },
+  {
+   "id": "D1-C00046",
+   "label": "TASC27(20R)/C28(20R)",
+   "label_zh": "",
+   "label_en": "20R",
+   "aliases": [],
+   "depth": 2
+  },
+  {
+   "id": "D1-C00047",
+   "label": "古盐度",
+   "label_zh": "古盐度",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00048",
+   "label": "古气候",
+   "label_zh": "古气候",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00049",
+   "label": "古氧化还原环境",
+   "label_zh": "古氧化还原环境",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00050",
+   "label": "古生产力",
+   "label_zh": "古生产力",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00051",
+   "label": "古水深",
+   "label_zh": "古水深",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00052",
+   "label": "咸水",
+   "label_zh": "咸水",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00053",
+   "label": "半咸水",
+   "label_zh": "半咸水",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00054",
+   "label": "淡水",
+   "label_zh": "淡水",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00055",
+   "label": "V",
+   "label_zh": "",
+   "label_en": "V",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00056",
+   "label": "B",
+   "label_zh": "",
+   "label_en": "B",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00057",
+   "label": "Ga",
+   "label_zh": "",
+   "label_en": "Ga",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00058",
+   "label": "Sr/Ba",
+   "label_zh": "",
+   "label_en": "Sr/Ba",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00059",
+   "label": "Sr/Ca",
+   "label_zh": "",
+   "label_en": "Sr/Ca",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00060",
+   "label": "B/Ga",
+   "label_zh": "",
+   "label_en": "B/Ga",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00061",
+   "label": "MgO/Al2O3",
+   "label_zh": "",
+   "label_en": "MgO/Al2O3",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00062",
+   "label": "TOC/S",
+   "label_zh": "",
+   "label_en": "TOC/S",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00063",
+   "label": "Ca/(Ca+Fe)",
+   "label_zh": "",
+   "label_en": "Ca+Fe",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00064",
+   "label": "Rb/K",
+   "label_zh": "",
+   "label_en": "Rb/K",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00065",
+   "label": "K/Na",
+   "label_zh": "",
+   "label_en": "K/Na",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00066",
+   "label": "伽马蜡烷指数",
+   "label_zh": "伽马蜡烷指数",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00067",
+   "label": "生物标志化合物",
+   "label_zh": "生物标志化合物",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00068",
+   "label": "伽马蜡烷指数（Ga/C30H）",
+   "label_zh": "伽马蜡烷指数（Ga/C30H）",
+   "label_en": "Ga/C30H",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00069",
+   "label": "GI值",
+   "label_zh": "GI值",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00070",
+   "label": "tricyclicterpane（三环萜烷）",
+   "label_zh": "tricyclicterpane（三环萜烷）",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00071",
+   "label": "regularsteranes（规则甾烷）",
+   "label_zh": "regularsteranes（规则甾烷）",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00072",
+   "label": "ΣREE",
+   "label_zh": "",
+   "label_en": "ΣREE",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00073",
+   "label": "Sr",
+   "label_zh": "",
+   "label_en": "Sr",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00074",
+   "label": "气候指数C",
+   "label_zh": "气候指数C",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00075",
+   "label": "CIA",
+   "label_zh": "",
+   "label_en": "CIA",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00076",
+   "label": "Mg/Ca",
+   "label_zh": "",
+   "label_en": "Mg/Ca",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00077",
+   "label": "Rb/Sr",
+   "label_zh": "",
+   "label_en": "Rb/Sr",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00078",
+   "label": "Sr/Cu",
+   "label_zh": "",
+   "label_en": "Sr/Cu",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00079",
+   "label": "Fe/Mn",
+   "label_zh": "",
+   "label_en": "Fe/Mn",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00080",
+   "label": "Na/Al",
+   "label_zh": "",
+   "label_en": "Na/Al",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00081",
+   "label": "Na/K",
+   "label_zh": "",
+   "label_en": "Na/K",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00082",
+   "label": "Ti/Al",
+   "label_zh": "",
+   "label_en": "Ti/Al",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00083",
+   "label": "伊利石/黏土",
+   "label_zh": "伊利石/黏土",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00084",
+   "label": "孢粉数量",
+   "label_zh": "孢粉数量",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00085",
+   "label": "温湿",
+   "label_zh": "温湿",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00086",
+   "label": "干旱",
+   "label_zh": "干旱",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00087",
+   "label": "潮湿",
+   "label_zh": "潮湿",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00088",
+   "label": "湿润",
+   "label_zh": "湿润",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00089",
+   "label": "干冷",
+   "label_zh": "干冷",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00090",
+   "label": "矿物",
+   "label_zh": "矿物",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00091",
+   "label": "含氧",
+   "label_zh": "含氧",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00092",
+   "label": "还原",
+   "label_zh": "还原",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00093",
+   "label": "氧化",
+   "label_zh": "氧化",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00094",
+   "label": "贫氧",
+   "label_zh": "贫氧",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00095",
+   "label": "缺氧",
+   "label_zh": "缺氧",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00096",
+   "label": "硫化",
+   "label_zh": "硫化",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00097",
+   "label": "强还原",
+   "label_zh": "强还原",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00098",
+   "label": "弱氧化弱还原",
+   "label_zh": "弱氧化弱还原",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00099",
+   "label": "富氧",
+   "label_zh": "富氧",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00100",
+   "label": "Mo",
+   "label_zh": "",
+   "label_en": "Mo",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00101",
+   "label": "U",
+   "label_zh": "",
+   "label_en": "U",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00102",
+   "label": "Ni/Co",
+   "label_zh": "",
+   "label_en": "Ni/Co",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00103",
+   "label": "V/Cr",
+   "label_zh": "",
+   "label_en": "V/Cr",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00104",
+   "label": "V/Ni",
+   "label_zh": "",
+   "label_en": "V/Ni",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00105",
+   "label": "U/Th",
+   "label_zh": "",
+   "label_en": "U/Th",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00106",
+   "label": "V/(V+Ni)",
+   "label_zh": "",
+   "label_en": "V+Ni",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00107",
+   "label": "δU",
+   "label_zh": "",
+   "label_en": "δU",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00108",
+   "label": "17α(H)-重排藿烷（C30*）丰度",
+   "label_zh": "17α(H)-重排藿烷（C30*）丰度",
+   "label_en": "H",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00109",
+   "label": "升藿烷指数",
+   "label_zh": "升藿烷指数",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00110",
+   "label": "Pr/Ph",
+   "label_zh": "",
+   "label_en": "Pr/Ph",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00111",
+   "label": "C29 steranes（C29甾烷）",
+   "label_zh": "C29 steranes（C29甾烷）",
+   "label_en": "C29甾烷",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00112",
+   "label": "C28 steranes（C28甾烷）",
+   "label_zh": "C28 steranes（C28甾烷）",
+   "label_en": "C28甾烷",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00113",
+   "label": "C27 steranes（C27甾烷）",
+   "label_zh": "C27 steranes（C27甾烷）",
+   "label_en": "C27甾烷",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00114",
+   "label": "20RC27",
+   "label_zh": "",
+   "label_en": "20RC27",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00115",
+   "label": "20RC28",
+   "label_zh": "",
+   "label_en": "20RC28",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00116",
+   "label": "20RC29",
+   "label_zh": "",
+   "label_en": "20RC29",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00117",
+   "label": "C19+20TT",
+   "label_zh": "",
+   "label_en": "C19+20TT",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00118",
+   "label": "C21TT",
+   "label_zh": "",
+   "label_en": "C21TT",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00119",
+   "label": "C23TT",
+   "label_zh": "",
+   "label_en": "C23TT",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00120",
+   "label": "重排藿烷指数",
+   "label_zh": "重排藿烷指数",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00121",
+   "label": "C30D/C30H",
+   "label_zh": "",
+   "label_en": "C30D/C30H",
+   "aliases": [],
+   "depth": 2
+  },
+  {
+   "id": "D1-C00122",
+   "label": "C30E/C30H",
+   "label_zh": "",
+   "label_en": "C30E/C30H",
+   "aliases": [],
+   "depth": 2
+  },
+  {
+   "id": "D1-C00123",
+   "label": "Ba",
+   "label_zh": "",
+   "label_en": "Ba",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00124",
+   "label": "Zn",
+   "label_zh": "",
+   "label_en": "Zn",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00125",
+   "label": "NI+CU+Zn",
+   "label_zh": "",
+   "label_en": "NI+CU+Zn",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00126",
+   "label": "Ba/Al",
+   "label_zh": "",
+   "label_en": "Ba/Al",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00127",
+   "label": "Al/Ti",
+   "label_zh": "",
+   "label_en": "Al/Ti",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00128",
+   "label": "Cu/Al",
+   "label_zh": "",
+   "label_en": "Cu/Al",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00129",
+   "label": "Ni/Al",
+   "label_zh": "",
+   "label_en": "Ni/Al",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00130",
+   "label": "P/Ti",
+   "label_zh": "",
+   "label_en": "P/Ti",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00131",
+   "label": "藻类孢粉个数",
+   "label_zh": "藻类孢粉个数",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00132",
+   "label": "Zr",
+   "label_zh": "",
+   "label_en": "Zr",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00133",
+   "label": "Rb",
+   "label_zh": "",
+   "label_en": "Rb",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00134",
+   "label": "Cu",
+   "label_zh": "",
+   "label_en": "Cu",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00135",
+   "label": "Ni",
+   "label_zh": "",
+   "label_en": "Ni",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00136",
+   "label": "Cr",
+   "label_zh": "",
+   "label_en": "Cr",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00137",
+   "label": "Th",
+   "label_zh": "",
+   "label_en": "Th",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00138",
+   "label": "SiO2",
+   "label_zh": "",
+   "label_en": "SiO2",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00139",
+   "label": "Al2O3",
+   "label_zh": "",
+   "label_en": "Al2O3",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00140",
+   "label": "TiO2",
+   "label_zh": "",
+   "label_en": "TiO2",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00141",
+   "label": "P2O5",
+   "label_zh": "",
+   "label_en": "P2O5",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00142",
+   "label": "Fe2O3",
+   "label_zh": "",
+   "label_en": "Fe2O3",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00143",
+   "label": "CaO",
+   "label_zh": "",
+   "label_en": "CaO",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00144",
+   "label": "MgO",
+   "label_zh": "",
+   "label_en": "MgO",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00145",
+   "label": "LOI",
+   "label_zh": "",
+   "label_en": "LOI",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00146",
+   "label": "浅水",
+   "label_zh": "浅水",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00147",
+   "label": "深水",
+   "label_zh": "深水",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00148",
+   "label": "自生黄铁矿",
+   "label_zh": "自生黄铁矿",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00149",
+   "label": "(S1+S2)/TOC",
+   "label_zh": "",
+   "label_en": "S1+S2",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00150",
+   "label": "Fe/Co",
+   "label_zh": "",
+   "label_en": "Fe/Co",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00151",
+   "label": "(Fe+Al)/(Ca+Mg)",
+   "label_zh": "",
+   "label_en": "Fe+Al",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00152",
+   "label": "Mn/Fe",
+   "label_zh": "",
+   "label_en": "Mn/Fe",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00153",
+   "label": "Ni/Ti",
+   "label_zh": "",
+   "label_en": "Ni/Ti",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00154",
+   "label": "Mn/Ti",
+   "label_zh": "",
+   "label_en": "Mn/Ti",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00155",
+   "label": "Co",
+   "label_zh": "",
+   "label_en": "Co",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00156",
+   "label": "草莓状黄铁矿",
+   "label_zh": "草莓状黄铁矿",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00157",
+   "label": "石英",
+   "label_zh": "石英",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00158",
+   "label": "粘土矿物",
+   "label_zh": "粘土矿物",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00159",
+   "label": "黄铁矿",
+   "label_zh": "黄铁矿",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00160",
+   "label": "磁学参数",
+   "label_zh": "磁学参数",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00161",
+   "label": "磁化率(χ)",
+   "label_zh": "磁化率(χ)",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00162",
+   "label": "非滞后剩磁磁化率（χARM）",
+   "label_zh": "非滞后剩磁磁化率（χARM）",
+   "label_en": "χARM",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00163",
+   "label": "饱和等温剩磁率（SIRM）",
+   "label_zh": "饱和等温剩磁率（SIRM）",
+   "label_en": "SIRM",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00164",
+   "label": "自然剩余磁化（NRM）",
+   "label_zh": "自然剩余磁化（NRM）",
+   "label_en": "NRM",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00165",
+   "label": "等温剩余磁化（IRM）",
+   "label_zh": "等温剩余磁化（IRM）",
+   "label_en": "IRM",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00166",
+   "label": "磁化率各向异性（AMS）",
+   "label_zh": "磁化率各向异性（AMS）",
+   "label_en": "AMS",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00167",
+   "label": "χARM/χ",
+   "label_zh": "",
+   "label_en": "χARM/χ",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00168",
+   "label": "磁性矿物(磁铁矿、赤铁矿、磁黄铁矿等)",
+   "label_zh": "磁性矿物(磁铁矿、赤铁矿、磁黄铁矿等)",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00169",
+   "label": "磁倾角",
+   "label_zh": "磁倾角",
+   "label_en": "",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00170",
+   "label": "名称",
+   "label_zh": "名称",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00171",
+   "label": "含量",
+   "label_zh": "含量",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00172",
+   "label": "比值",
+   "label_zh": "比值",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00173",
+   "label": "数量",
+   "label_zh": "数量",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00174",
+   "label": "烃源岩",
+   "label_zh": "烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00175",
+   "label": "基本信息",
+   "label_zh": "基本信息",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00176",
+   "label": "烃源岩品质",
+   "label_zh": "烃源岩品质",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00177",
+   "label": "古环境",
+   "label_zh": "古环境",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00178",
+   "label": "古地磁",
+   "label_zh": "古地磁",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00179",
+   "label": "州/省",
+   "label_zh": "州/省",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00180",
+   "label": "纬度",
+   "label_zh": "纬度",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00181",
+   "label": "经度",
+   "label_zh": "经度",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00182",
+   "label": "盆地名称",
+   "label_zh": "盆地名称",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00183",
+   "label": "样品来源",
+   "label_zh": "样品来源",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00184",
+   "label": "代",
+   "label_zh": "代",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00185",
+   "label": "纪",
+   "label_zh": "纪",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00186",
+   "label": "地层组",
+   "label_zh": "地层组",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00187",
+   "label": "地层段",
+   "label_zh": "地层段",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00188",
+   "label": "地层小层",
+   "label_zh": "地层小层",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00189",
+   "label": "井名",
+   "label_zh": "井名",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00190",
+   "label": "样品深度",
+   "label_zh": "样品深度",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00191",
+   "label": "定年",
+   "label_zh": "定年",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00192",
+   "label": "Pb206/U238",
+   "label_zh": "",
+   "label_en": "Pb206/U238",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00193",
+   "label": "Th/U",
+   "label_zh": "",
+   "label_en": "Th/U",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00194",
+   "label": "K/Ar",
+   "label_zh": "",
+   "label_en": "K/Ar",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00195",
+   "label": "40Ar/39Ar",
+   "label_zh": "",
+   "label_en": "40Ar/39Ar",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00196",
+   "label": "烃源岩类型",
+   "label_zh": "烃源岩类型",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00197",
+   "label": "有机质类型",
+   "label_zh": "有机质类型",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00198",
+   "label": "有机质丰度",
+   "label_zh": "有机质丰度",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00199",
+   "label": "有机质成熟度",
+   "label_zh": "有机质成熟度",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00200",
+   "label": "有机质来源",
+   "label_zh": "有机质来源",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00201",
+   "label": "岩石类型",
+   "label_zh": "岩石类型",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00202",
+   "label": "沉积环境",
+   "label_zh": "沉积环境",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00203",
+   "label": "I型干酪根",
+   "label_zh": "I型干酪根",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00204",
+   "label": "Ⅱ1型干酪根",
+   "label_zh": "Ⅱ1型干酪根",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00205",
+   "label": "Ⅱ2型干酪根",
+   "label_zh": "Ⅱ2型干酪根",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00206",
+   "label": "Ⅲ型干酪根",
+   "label_zh": "Ⅲ型干酪根",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00207",
+   "label": "TOC",
+   "label_zh": "",
+   "label_en": "TOC",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00208",
+   "label": "生烃潜量（S1+S2）",
+   "label_zh": "生烃潜量（S1+S2）",
+   "label_en": "S1+S2",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00209",
+   "label": "氯仿沥青A",
+   "label_zh": "氯仿沥青A",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00210",
+   "label": "总烃（HC）",
+   "label_zh": "总烃（HC）",
+   "label_en": "HC",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00211",
+   "label": "岩石热解参数",
+   "label_zh": "岩石热解参数",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00212",
+   "label": "原始热解烃量（S2）",
+   "label_zh": "原始热解烃量（S2）",
+   "label_en": "S2",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00213",
+   "label": "氢指数（HI）",
+   "label_zh": "氢指数（HI）",
+   "label_en": "HI",
+   "aliases": [],
+   "depth": 1
+  },
+  {
+   "id": "D1-C00214",
+   "label": "差烃源岩",
+   "label_zh": "差烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00215",
+   "label": "中等烃源岩",
+   "label_zh": "中等烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00216",
+   "label": "好烃源岩",
+   "label_zh": "好烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  },
+  {
+   "id": "D1-C00217",
+   "label": "最好烃源岩",
+   "label_zh": "最好烃源岩",
+   "label_en": "",
+   "aliases": [],
+   "depth": 0
+  }
+ ],
+ "relations": [
+  {
+   "source": "D1-C00199",
+   "target": "D1-C00001",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00199",
+   "target": "D1-C00001",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00001",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00199",
+   "target": "D1-C00001",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00003",
+   "target": "D1-C00001",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00199",
+   "target": "D1-C00001",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00199",
+   "target": "D1-C00002",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00199",
+   "target": "D1-C00002",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00211",
+   "target": "D1-C00002",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00199",
+   "target": "D1-C00002",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00003",
+   "type": "includes"
+  },
+  {
+   "source": "D1-C00199",
+   "target": "D1-C00004",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00199",
+   "target": "D1-C00005",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00199",
+   "target": "D1-C00006",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00201",
+   "target": "D1-C00007",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00201",
+   "target": "D1-C00008",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00201",
+   "target": "D1-C00009",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00201",
+   "target": "D1-C00010",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00201",
+   "target": "D1-C00011",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00201",
+   "target": "D1-C00012",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00201",
+   "target": "D1-C00013",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00202",
+   "target": "D1-C00014",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00202",
+   "target": "D1-C00015",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00202",
+   "target": "D1-C00016",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00017",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00017",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00018",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00018",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00211",
+   "target": "D1-C00019",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00019",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00020",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00020",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00020",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00021",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00021",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00022",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00022",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00023",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00023",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00024",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00024",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00025",
+   "type": "includes"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00025",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00026",
+   "type": "includes"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00027",
+   "type": "includes"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00028",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00025",
+   "target": "D1-C00028",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00025",
+   "target": "D1-C00029",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00025",
+   "target": "D1-C00030",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00025",
+   "target": "D1-C00031",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00025",
+   "target": "D1-C00032",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00033",
+   "type": "includes"
+  },
+  {
+   "source": "D1-C00033",
+   "target": "D1-C00034",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00033",
+   "target": "D1-C00035",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00033",
+   "target": "D1-C00036",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00033",
+   "target": "D1-C00037",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00038",
+   "type": "includes"
+  },
+  {
+   "source": "D1-C00038",
+   "target": "D1-C00039",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00038",
+   "target": "D1-C00040",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00038",
+   "target": "D1-C00041",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00001",
+   "target": "D1-C00042",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00039",
+   "target": "D1-C00042",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00039",
+   "target": "D1-C00043",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00040",
+   "target": "D1-C00044",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00040",
+   "target": "D1-C00045",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00041",
+   "target": "D1-C00046",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00177",
+   "target": "D1-C00047",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00177",
+   "target": "D1-C00048",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00177",
+   "target": "D1-C00049",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00177",
+   "target": "D1-C00050",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00177",
+   "target": "D1-C00051",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00052",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00053",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00054",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00055",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00055",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00056",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00056",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00057",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00057",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00058",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00058",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00058",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00058",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00059",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00059",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00060",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00060",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00060",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00061",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00061",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00062",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00062",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00063",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00063",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00064",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00064",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00065",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00065",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00047",
+   "target": "D1-C00066",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00067",
+   "type": "includes"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00068",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00069",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00070",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00071",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00072",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00072",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00073",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00073",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00074",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00074",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00075",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00075",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00076",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00076",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00077",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00077",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00077",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00078",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00078",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00079",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00079",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00080",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00080",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00081",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00081",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00082",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00082",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00090",
+   "target": "D1-C00083",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00083",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00084",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00085",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00086",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00087",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00088",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00048",
+   "target": "D1-C00089",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00090",
+   "type": "includes"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00091",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00092",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00093",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00094",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00095",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00096",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00097",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00098",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00099",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00100",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00100",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00100",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00101",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00101",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00101",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00102",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00102",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00103",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00103",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00104",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00104",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00105",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00105",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00105",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00106",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00106",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00107",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00107",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00199",
+   "target": "D1-C00108",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00108",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00108",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00109",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00109",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00110",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00110",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00110",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00110",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00110",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00202",
+   "target": "D1-C00110",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00110",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00110",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00110",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00049",
+   "target": "D1-C00110",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00111",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00112",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00113",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00114",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00115",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00116",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00117",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00118",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00119",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00120",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00120",
+   "target": "D1-C00121",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00120",
+   "target": "D1-C00122",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00123",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00123",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00124",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00124",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00125",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00125",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00126",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00126",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00127",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00127",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00128",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00128",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00129",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00129",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00130",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00130",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00131",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00132",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00132",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00133",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00133",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00134",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00134",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00135",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00135",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00136",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00136",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00137",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00137",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00138",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00138",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00139",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00139",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00140",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00140",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00141",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00141",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00142",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00142",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00143",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00143",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00144",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00144",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00145",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00050",
+   "target": "D1-C00145",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00146",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00147",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00090",
+   "target": "D1-C00148",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00148",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00211",
+   "target": "D1-C00149",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00149",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00150",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00150",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00151",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00151",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00152",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00152",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00153",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00153",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00154",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00154",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00155",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00155",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00090",
+   "target": "D1-C00156",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00090",
+   "target": "D1-C00157",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00090",
+   "target": "D1-C00158",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00090",
+   "target": "D1-C00159",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00160",
+   "type": "includes"
+  },
+  {
+   "source": "D1-C00160",
+   "target": "D1-C00161",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00160",
+   "target": "D1-C00162",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00160",
+   "target": "D1-C00163",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00160",
+   "target": "D1-C00164",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00160",
+   "target": "D1-C00165",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00160",
+   "target": "D1-C00166",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00160",
+   "target": "D1-C00167",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00160",
+   "target": "D1-C00168",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00160",
+   "target": "D1-C00169",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00160",
+   "target": "D1-C00170",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00003",
+   "target": "D1-C00170",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00038",
+   "target": "D1-C00170",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00033",
+   "target": "D1-C00170",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00211",
+   "target": "D1-C00170",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00025",
+   "target": "D1-C00170",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00090",
+   "target": "D1-C00170",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00170",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00170",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00170",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00160",
+   "target": "D1-C00171",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00003",
+   "target": "D1-C00171",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00038",
+   "target": "D1-C00171",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00033",
+   "target": "D1-C00171",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00025",
+   "target": "D1-C00171",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00090",
+   "target": "D1-C00171",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00067",
+   "target": "D1-C00171",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00027",
+   "target": "D1-C00171",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00172",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00211",
+   "target": "D1-C00173",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00175",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00176",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00177",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00178",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00179",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00180",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00181",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00182",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00183",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00184",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00185",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00186",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00187",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00188",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00189",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00190",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00175",
+   "target": "D1-C00191",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00191",
+   "target": "D1-C00192",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00026",
+   "target": "D1-C00193",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00193",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00191",
+   "target": "D1-C00193",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00191",
+   "target": "D1-C00194",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00191",
+   "target": "D1-C00195",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00176",
+   "target": "D1-C00196",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00176",
+   "target": "D1-C00197",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00176",
+   "target": "D1-C00198",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00176",
+   "target": "D1-C00199",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00176",
+   "target": "D1-C00200",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00196",
+   "target": "D1-C00201",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00196",
+   "target": "D1-C00202",
+   "type": "has Property"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00203",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00204",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00205",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00206",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00051",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00211",
+   "target": "D1-C00207",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00207",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00211",
+   "target": "D1-C00208",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00208",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00209",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00209",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00209",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00210",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00174",
+   "target": "D1-C00211",
+   "type": "includes"
+  },
+  {
+   "source": "D1-C00211",
+   "target": "D1-C00212",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00197",
+   "target": "D1-C00213",
+   "type": "is reflected by"
+  },
+  {
+   "source": "D1-C00211",
+   "target": "D1-C00213",
+   "type": "has Subclass"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00214",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00215",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00216",
+   "type": "has Value"
+  },
+  {
+   "source": "D1-C00198",
+   "target": "D1-C00217",
+   "type": "has Value"
+  }
+ ]
+}

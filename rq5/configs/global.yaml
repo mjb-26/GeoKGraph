@@ -1,0 +1,113 @@
+project:
+  name: "GeoKGraph RQ5 — Quality Cascade (three scenarios)"
+  version: "2.0.0"
+  seed: 42
+
+paths:
+  root: ""
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  data_gold: "data/gold"
+  scripts: "scripts"
+  results: "results"
+  manifest: "results/manifest"
+  ablation: "results/ablation"
+  rq5: "results/runs"
+  tables: "results/runs/tables"
+  notebooks: "notebooks"
+  cascade_processed: "data/processed/cascade"
+  rq4_root: "../rq4"
+  rq4_processed: "../rq4/data/processed"
+  rq4_gold: "../rq4/data/gold/qa"
+  rq4_results: "../rq4/results/runs"
+  rq2_results: "../rq2/results/runs"
+  rq3_results: "../rq3/results/runs"
+  env_file: "../rq4/global-cu-au-deposits/.env"
+
+domains:
+  D1:
+    name: "Petroleum, oil, and gas"
+    rq1_processed: "../rq1/data/processed/d1_processed"
+  D2:
+    name: "Global Cu-Au Deposits"
+    rq1_processed: "../rq1/data/processed/d2_processed"
+  D3:
+    name: "Fault and Basin Tectonics"
+    rq1_processed: "../rq1/data/processed/d3_processed"
+
+retrieval:
+  embedding_dim: 1024
+  embedding_model: "BAAI/bge-m3"
+  local_snapshot: "models/bge-m3"
+  primary_k: 20
+  pool_depth: 50
+  rrf_k: 60
+  top_k_chunks: 20
+  top_k_triples: 20
+  top_k_concepts: 10
+
+evaluation:
+  bootstrap_iterations: 1000
+  confidence_level: 0.95
+  holm_correction: true
+  questions_per_domain: 40
+  gold_mix: { factual: 10, multi_hop: 10, comparative: 10, synthesis: 10 }
+
+llm:
+  backbone: "deepseek/deepseek-v3.2"
+  temperature: 0.0
+  max_output_tokens: 600
+
+l1:
+  corruption_rate: 0.03
+  window_chars: 800
+  stride_chars: 700
+  note: "Controlled synthetic ungoverned text on D1 only. Not authentic raw OCR."
+
+l3:
+  type_misassign_rate: 0.35
+  reverse_rate: 0.10
+  illegal_relation_rate: 0.20
+  provenance_drop_rate: 0.40
+  d2_surface_corrupt_frac: 0.15
+  note: "Calibrated from RQ3 unconstrained error profile. RQ3 unconstrained covers 400 chunks/domain, not the full QA graph."
+
+l4:
+  policy: "abstain_if_any_unsupported"
+  skip_repair: true
+  note: "Evidence-only verify. Gold is evaluation-only. No LODO threshold search."
+
+upstream:
+  rq2:
+    full_dir: "../rq2/results/runs"
+    llm_only: "../rq2/results/runs/{domain}/ontology_llm_only.jsonl"
+    geokgraph_full: "../rq2/results/runs/{domain}/ontology_geokgraph_full.jsonl"
+  rq3:
+    unconstrained: "../rq3/results/runs/{domain}/extract_unconstrained.jsonl"
+    geokgraph_full: "../rq3/results/runs/{domain}/extract_geokgraph_full.jsonl"
+  rq4:
+    gold_qa: "../rq4/data/gold/qa"
+    geokgraph_final: "../rq4/results/runs/{domain}_geokgraph_final.jsonl"
+    llm_only_final: "../rq4/results/runs/{domain}_llm_only_final.jsonl"
+    scores_geokgraph: "../rq4/results/runs/scores_{domain}_geokgraph_final.jsonl"
+    scores_llm_only: "../rq4/results/runs/scores_{domain}_llm_only_final.jsonl"
+
+cascade_artifacts:
+  clean:
+    asset_root: "../rq4/data/processed"
+    reuse_predictions: true
+  l2_off:
+    asset_root: "data/processed/cascade/l2_off"
+    domains: [D1, D2, D3]
+  l1_off:
+    asset_root: "data/processed/cascade/l1_off"
+    domains: [D1]
+  l3_off:
+    asset_root: "data/processed/cascade/l3_off"
+    domains: [D1, D2]
+  l1_l2:
+    asset_root: "data/processed/cascade/l1_l2"
+    domains: [D1]
+  l1_l2_l3:
+    asset_root: "data/processed/cascade/l1_l2_l3"
+    domains: [D1]

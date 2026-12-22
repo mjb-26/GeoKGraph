@@ -1,0 +1,41 @@
+baselines:
+  hipporag:
+    display_name: "HippoRAG 2"
+    in_main_table: true
+    repository: "https://github.com/OSU-NLP-Group/HippoRAG"
+    version: "v2.0.0a4"
+    local_repo: "external_baselines/hipporag_repo"
+    native_output: "external_baselines/hipporag/{domain}/output.jsonl"
+    adapter: "external_baselines/run_hipporag.py"
+    adapter_format: "generic"
+  ms_graphrag:
+    display_name: "Microsoft GraphRAG"
+    in_main_table: true
+    repository: "https://github.com/microsoft/graphrag"
+    version: "PIN_ON_INDEX"
+    native_output: "external_baselines/ms_graphrag/{domain}/output.jsonl"
+    adapter: "external_baselines/run_ms_graphrag.py"
+    adapter_format: "generic"
+  LightRAG:
+    display_name: "LightRAG (cite only)"
+    in_main_table: false
+    repository: "https://github.com/HKUDS/LightRAG"
+  PathRAG:
+    display_name: "PathRAG (cite only)"
+    in_main_table: false
+    repository: "https://github.com/BUPT-GAMMA/PathRAG"
+  KAG:
+    display_name: "KAG (cite only)"
+    in_main_table: false
+    repository: "https://github.com/OpenSPG/KAG"
+
+fairness:
+  domains: ["D1", "D2", "D3"]
+  same_corpus_split: true
+  same_llm_backbone_when_configurable: true
+  same_embedding_model_when_configurable: true
+  same_decoding_budget: true
+  paper_runner: "file-based harness over RQ1 chunks + exported instance graphs"
+  excluded_runs:
+    - "Preliminary 50-document indexes and 20-question pilot"
+    - "Microsoft GraphRAG on D2 (incomplete index)"

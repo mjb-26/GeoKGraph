@@ -1,0 +1,103 @@
+project:
+  name: "GeoKGraph RQ2 — Corpus-Grounded Ontology Construction"
+  version: "1.1.0"
+  seed: 42
+
+paths:
+  root: ""
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  data_gold: "data/gold"
+  scripts: "scripts"
+  results: "results"
+  manifest: "results/manifest"
+  rq2: "results/runs"
+  tables: "results/runs/tables"
+  notebooks: "notebooks"
+  rq1_root: "../rq1"
+  rq1_processed: "../rq1/data/processed"
+  rq1_results: "../rq1/results/runs"
+
+domains:
+  D1:
+    name: "Petroleum, oil, and gas"
+    rq1_processed: "../rq1/data/processed/d1_processed"
+    rq1_abc: "../rq1/results/runs/D1/abc_full.jsonl"
+    neo4j_label: "烃源岩0722"
+  D2:
+    name: "Global Cu-Au Deposits"
+    rq1_processed: "../rq1/data/processed/d2_processed"
+    rq1_abc: "../rq1/results/runs/D2/abc_full.jsonl"
+    neo4j_label: "本体知识图谱-全球铜金矿床260403"
+  D3:
+    name: "Fault and Basin Tectonics"
+    rq1_processed: "../rq1/data/processed/d3_processed"
+    rq1_abc: "../rq1/results/runs/D3/abc_full.jsonl"
+    neo4j_label: "本体知识图谱-构造地质学260401"
+
+retrieval:
+  embedding_dim: 1024
+  embedding_model: "BAAI/bge-m3"
+  primary_k: 10
+  secondary_ks: [5, 20, 50]
+  pool_depth: 50
+
+abc:
+  source: "rq1 Full_ABC (results/runs/DX/abc_full.jsonl) — do not retag"
+  lambda_hierarchical: 0.5
+  channel_a_threshold: 0.65
+  channel_b_threshold: 0.50
+  max_tags_per_chunk: 8
+
+evaluation:
+  agreement_target_kappa: 0.7
+  agreement_target_alpha: 0.7
+  candidate_budget:
+    concepts: 120
+    relations: 60
+    axioms: 20
+  sample_per_domain: 100
+  sample_equal_per_method: true
+
+ontology_methods:
+  OntoGen:
+    display_name: "OntoGen"
+    group: "external"
+    in_main_table: true
+    artifact_file: "ontology_ontogen.jsonl"
+    supported_artifact_types: ["concept", "relation"]
+  AutoSchemaKG:
+    display_name: "AutoSchemaKG"
+    group: "external"
+    in_main_table: true
+    artifact_file: "ontology_autoschemakg.jsonl"
+    supported_artifact_types: ["concept", "relation"]
+  LLM_only:
+    display_name: "LLM-only expansion"
+    group: "ablation"
+    in_main_table: true
+    artifact_file: "ontology_llm_only.jsonl"
+    supported_artifact_types: ["concept", "relation", "axiom"]
+  Corpus_grounded_no_constraints:
+    display_name: "Corpus-grounded, unconstrained"
+    group: "ablation"
+    in_main_table: true
+    artifact_file: "ontology_corpus_grounded_no_constraints.jsonl"
+    supported_artifact_types: ["concept", "relation", "axiom"]
+  GeoKGraph_full:
+    display_name: "GeoKGraph full method"
+    group: "ablation"
+    in_main_table: true
+    artifact_file: "ontology_geokgraph_full.jsonl"
+    supported_artifact_types: ["concept", "relation", "axiom"]
+  LLMs4OL_taxonomy:
+    display_name: "LLMs4OL (cite only)"
+    group: "external"
+    in_main_table: false
+    artifact_file: "ontology_llms4ol_taxonomy.jsonl"
+    supported_artifact_types: ["concept", "taxonomy_relation"]
+
+llm:
+  backbone: "deepseek/deepseek-v3.2 (via OpenRouter)"
+  temperature: 0.0
+  max_output_tokens: 4096

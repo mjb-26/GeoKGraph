@@ -1,0 +1,6 @@
+method,n_artifacts,n_concepts,n_judged_artifacts,Acceptance
+OntoGen,378,360,60,0.100
+AutoSchemaKG,540,360,60,0.233
+LLM_only,330,191,60,0.300
+Corpus_grounded_no_constraints,328,197,60,0.633
+GeoKGraph_full,280,149,60,0.683

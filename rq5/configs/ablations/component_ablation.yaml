@@ -1,0 +1,38 @@
+variants:
+  - id: Full_GeoKGraph
+    description: Full GeoKGraph pipeline, no components removed.
+    remove: []
+
+  - id: Without_ABC_annotation
+    description: Use lexical retrieval only; disable Channel A/B/C annotations.
+    remove: [abc_annotation]
+
+  - id: Without_ontology_constraints
+    description: Remove ontology constraints during instance extraction.
+    remove: [ontology_constraints]
+
+  - id: Without_provenance_linking
+    description: Remove provenance linking (Π = ∅) so citations are ungrounded.
+    remove: [provenance_linking]
+
+  - id: Without_Universal_Triple_channel
+    description: Disable the Universal Triple retrieval channel.
+    remove: [universal_triple_channel]
+
+  - id: Without_query_router
+    description: Always run hybrid retrieval; remove the query-to-mode router.
+    remove: [query_router]
+
+  - id: Without_quality_weighted_fusion
+    description: Replace quality-weighted fusion Q(e) with uniform fusion.
+    remove: [quality_weighted_fusion]
+
+  - id: Without_reasoning_path
+    description: Disable explicit reasoning-path generation in the LLM.
+    remove: [reasoning_path]
+
+metrics:
+  - Multi_hop
+  - Faithfulness
+  - Citation_P
+  - Hallucination

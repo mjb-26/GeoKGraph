@@ -1,0 +1,76 @@
+protocol: three_scenarios
+lean_matrix: true
+smoke_ids: [D1-F01, D1-M01, D1-C01, D1-S01]
+tag: cascade
+
+scenarios:
+  S1:
+    name: "Technique, no delivery QC"
+    source: "rq4 geokgraph final"
+    l4: false
+    n: 120
+  S2:
+    name: "No technique, no QC"
+    source: "rq4 llm_only final"
+    l4: false
+    n: 120
+  S3:
+    name: "QC at every stage + L4 abstain"
+    source: "S1 answers after L4"
+    l4: true
+    n: 120
+
+conditions:
+  - id: clean
+    description: RQ4 GeoKGraph assets. Always deliver. L4 off.
+    degraded: []
+    domains: [D1, D2, D3]
+    generate: false
+    reuse_rq4: geokgraph
+  - id: l2_off
+    description: LLM-only ontology swap. Clean chunks and triples.
+    degraded: [L2]
+    domains: [D1, D2, D3]
+    generate: true
+  - id: l1_off
+    description: Synthetic ungoverned D1 corpus (rechunk + 3% noise). Not authentic OCR.
+    degraded: [L1]
+    domains: [D1]
+    generate: true
+  - id: l3_off
+    description: Calibrated graph noise from RQ3 unconstrained profile.
+    degraded: [L3]
+    domains: [D1, D2]
+    generate: true
+  - id: l1_l2
+    description: D1 degraded corpus then D1-scale ontology expansion without Valid().
+    degraded: [L1, L2]
+    domains: [D1]
+    generate: true
+  - id: l1_l2_l3
+    description: D1 L1 then new ontology then calibrated graph corruption.
+    degraded: [L1, L2, L3]
+    domains: [D1]
+    generate: true
+
+l4:
+  targets:
+    - { scenario: S1, method: geokgraph, n: 120 }
+    - { scenario: S2, method: llm_only, n: 120 }
+    - { scenario: cascade, condition: l1_l2_l3, domains: [D1], n: 40 }
+  policy: abstain_if_any_unsupported
+  repair: false
+
+metrics:
+  - Acc.
+  - Multi
+  - Faith.
+  - Halluc.
+  - Cit. P
+  - Coverage
+  - gold_ev_hit
+
+escalate:
+  d1_l1_null: "add L1 on D3 only if D1 L1 QA delta is null"
+  d2_l3_null: "stop; do not launch full unconstrained D2 extract"
+  d1_cascade_not_worse: "report additive/subadditive; do not expand to D2"
