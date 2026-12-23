@@ -38,4 +38,4 @@ For end-to-end runs, configure the corpus, embeddings, graph exports and model s
 
 ## Citation and rights
 
-See [citation metadata](CITATION.cff) for the manuscript authors and title. See the [rights notice](RIGHTS.md) for the scope of this release.
+The original software is available under the [MIT License](LICENSE). See [citation metadata](CITATION.cff) for the manuscript authors and title. See the [rights notice](RIGHTS.md) for the scope of this release.
